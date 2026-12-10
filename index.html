@@ -1304,6 +1304,21 @@ footer {
 .overlay-text.is-visible .w { opacity:1; transform:none; }
 .overlay-text.is-visible + .hero-actions { transition-delay: 1.3s; }
 </style>
+<style id="about-split">
+.content-section.about-split {
+    max-width: 1140px; margin: 0 auto; padding: 90px 30px;
+    display: grid; grid-template-columns: 1.05fr 1fr; gap: 60px; align-items: center; text-align: left;
+}
+.about-photo { margin: 0; }
+.about-photo img { width: 100%; height: 440px; object-fit: cover; object-position: 40% 50%; display: block; border-radius: 12px; box-shadow: 0 10px 20px rgba(0,0,0,.18); }
+.about-split .about-text p { margin: 0 0 6px; line-height: 1.75; }
+.about-split .button-container { justify-content: flex-start; text-align: left; }
+@media (max-width: 860px) {
+    .content-section.about-split { grid-template-columns: 1fr; gap: 30px; padding: 50px 20px; text-align: center; }
+    .about-photo img { height: 260px; }
+    .about-split .button-container { justify-content: center; text-align: center; }
+}
+</style>
 </head>
 
 <body>
@@ -1351,7 +1366,11 @@ footer {
         </div>
     </div>
 
-    <section id="about" class="content-section">
+    <section id="about" class="content-section about-split">
+        <figure class="about-photo">
+            <img src="opt/p-10.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="Πιανίστας σε εκδήλωση της Α.Μ.Κ.Ε. ΔΙΕΘΝΗΣ ΔΡΑΣΗ μπροστά στο κοινό">
+        </figure>
+        <div class="about-text">
         <h3 data-lang-key="about-title">Σχετικά με εμάς</h3>
         <p data-lang-key="about-text">
             Η <strong data-lang-key="about-bold">Α.Μ.Κ.Ε. ΔΙΕΘΝΗΣ ΔΡΑΣΗ - INTERACTION</strong> είναι μια Αστική Μη Κερδοσκοπική Εταιρεία που δραστηριοποιείται
@@ -1361,6 +1380,7 @@ footer {
         </p>
         <div class="button-container">
              <a href="about.html" class="join-button" data-lang-key="btn-about" data-aos="zoom-in" data-aos-delay="200">Γνώρισε την ΑΜΚΕ</a>
+        </div>
         </div>
         </section>
 
