@@ -1393,6 +1393,26 @@ footer {
         background: linear-gradient(90deg, rgba(44,62,80,.95) 0%, rgba(44,62,80,.85) 28%, rgba(44,62,80,.4) 48%, rgba(44,62,80,0) 68%); }
     .st-desc p { text-shadow: 0 1px 10px rgba(20,30,40,.6); }
 }
+@media (max-width: 860px) {
+    #projects.stage { height: 100vh !important; height: 100svh !important; min-height: 700px; max-height: 920px; }
+    .st-scene { inset: 0; top: 0; left: 0; right: 0; bottom: 0; height: auto; display: block; overflow: hidden; border-radius: 0; }
+    .st-img, .st-scene[data-s] .st-img {
+        position: absolute; top: 0; left: 0; height: 100%; width: auto; max-width: none; max-height: none;
+        border-radius: 0; box-shadow: none; object-fit: cover;
+        animation: stPan 18s ease-in-out infinite alternate;
+    }
+    .st-scene[data-s="1"] .st-img, .st-scene[data-s="3"] .st-img, .st-scene[data-s="5"] .st-img { animation-direction: alternate-reverse; }
+    @keyframes stPan { from { transform: translateX(0) scale(1.02); } to { transform: translateX(calc(-100% + 100vw)) scale(1.02); } }
+    .st-veil { display: block; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+        background: linear-gradient(180deg, rgba(44,62,80,.92) 0%, rgba(44,62,80,.75) 30%, rgba(44,62,80,.15) 48%, rgba(44,62,80,.2) 58%, rgba(44,62,80,.92) 78%, rgba(44,62,80,.97) 100%); }
+    .st-inner { position: absolute; inset: 0; height: auto; min-height: 0; padding: 40px 22px 36px; justify-content: space-between; }
+    .st-left { flex: 0 0 auto; }
+    #projects.stage h3 { margin-bottom: 18px; }
+    .st-name { font-size: 29px; }
+    .st-names { margin-bottom: 0; }
+    .st-right { flex: 0 0 auto; }
+    .st-desc p { text-shadow: 0 1px 10px rgba(20,30,40,.7); }
+}
 @media (prefers-reduced-motion: reduce) { .st-img { animation: none; } }
 </style>
 </head>
