@@ -1297,6 +1297,13 @@ footer {
         footer.site-footer { margin-top: 0; }
     </style>
 <style id="hero-anim">.hero-actions{opacity:0;top:calc(65% + 64px);transition:top 1s ease-out,opacity .8s ease-in}.overlay-text.is-visible ~ .hero-actions{opacity:1;top:calc(50% + 64px)}@media (max-width:768px){.hero-actions{top:auto;bottom:22px;transform:translate(-50%,40px);transition:transform 1s ease-out,opacity .8s ease-in}.overlay-text.is-visible ~ .hero-actions{top:auto;transform:translate(-50%,0)}}</style>
+<style id="hero-words">
+.overlay-text { width:auto !important; border-right:0 !important; animation:none !important; white-space:nowrap; }
+@media (max-width:768px){ .overlay-text{ white-space:normal; width:90% !important; } }
+.overlay-text .w { display:inline-block; opacity:0; transform:translateY(28px); transition:opacity .6s ease, transform .6s ease; }
+.overlay-text.is-visible .w { opacity:1; transform:none; }
+.overlay-text.is-visible + .hero-actions { transition-delay: 1.3s; }
+</style>
 </head>
 
 <body>
@@ -2681,6 +2688,11 @@ document.addEventListener("DOMContentLoaded", function() {
 </script>
     <script src="lang.js" defer></script>
 
+<script>
+(function(){var t=document.getElementById('typing-text'); if(!t) return;
+var words=t.textContent.trim().split(/\s+/);
+t.innerHTML=words.map(function(w,i){return '<span class="w" style="transition-delay:'+(0.15+i*0.18)+'s">'+w+'</span>'}).join(' ');})();
+</script>
 </body>
 
 </html>
