@@ -1251,9 +1251,11 @@ footer {
         }
         .overlay-text { background: none !important; box-shadow: none !important; text-shadow: 0 2px 18px rgba(0,0,0,.55); z-index: 2; }
         .hero-actions {
-            position: absolute; left: 50%; top: calc(50% + 64px); transform: translateX(-50%);
+            position: absolute; left: 50%; top: calc(65% + 64px); transform: translateX(-50%);
             display: flex; gap: 14px; z-index: 2; white-space: nowrap;
+            opacity: 0; transition: top 1s ease-out, opacity 0.8s ease-in;
         }
+        .overlay-text.is-visible + .hero-actions { top: calc(50% + 64px); opacity: 1; }
         .hero-actions .join-button { margin: 0; }
         .hero-btn-ghost {
             display: inline-block; padding: 10px 20px; border-radius: 6px; font-weight: 600; font-size: .95em;
@@ -1261,7 +1263,8 @@ footer {
         }
         .hero-btn-ghost:hover { background: #fff; color: #2C3E50; }
         @media (max-width: 768px) {
-            .hero-actions { top: auto; bottom: 22px; }
+            .hero-actions { top: auto; bottom: 22px; transform: translate(-50%, 60px); transition: transform 1s ease-out, opacity 0.8s ease-in; }
+            .overlay-text.is-visible + .hero-actions { top: auto; transform: translate(-50%, 0); }
             .hero-actions a { font-size: .85em; padding: 8px 14px; }
         }
 
@@ -1293,6 +1296,7 @@ footer {
         }
         footer.site-footer { margin-top: 0; }
     </style>
+<style id="hero-anim">.hero-actions{opacity:0;top:calc(65% + 64px);transition:top 1s ease-out,opacity .8s ease-in}.overlay-text.is-visible ~ .hero-actions{opacity:1;top:calc(50% + 64px)}@media (max-width:768px){.hero-actions{top:auto;bottom:22px;transform:translate(-50%,40px);transition:transform 1s ease-out,opacity .8s ease-in}.overlay-text.is-visible ~ .hero-actions{top:auto;transform:translate(-50%,0)}}</style>
 </head>
 
 <body>
