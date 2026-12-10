@@ -1412,7 +1412,19 @@ footer {
     .st-name { font-size: 29px; }
     .st-names { margin-bottom: 0; }
     .st-right { flex: 0 0 auto; }
-    .st-desc p { text-shadow: 0 1px 10px rgba(20,30,40,.7); }
+    .st-desc p { text-shadow: 0 1px 10px rgba(20,30,40,.7); font-size: 1em; }
+    /* smaller titles so faces stay visible */
+    #projects.stage h3 { font-size: 1.25em; margin-bottom: 12px; }
+    .st-name { font-size: 21px; line-height: 1.25; gap: 10px; }
+    .st-num { font-size: .45em; transform: translateY(-.45em); }
+    .st-inner { padding-top: 26px; }
+    /* GRis photo: whole width, no sideways travel -> both ministers always visible */
+    .st-scene[data-s="3"] .st-img {
+        width: 100%; height: auto; top: 50%; left: 0;
+        animation: stZoomOnly 16s ease-in-out infinite alternate;
+    }
+    @keyframes stZoomOnly { from { transform: translateY(-50%) scale(1); } to { transform: translateY(-50%) scale(1.06); } }
+    .st-veil { background: linear-gradient(180deg, rgba(44,62,80,.9) 0%, rgba(44,62,80,.55) 18%, rgba(44,62,80,.05) 34%, rgba(44,62,80,.1) 58%, rgba(44,62,80,.9) 76%, rgba(44,62,80,.97) 100%); }
 }
 @media (prefers-reduced-motion: reduce) { .st-img { animation: none; } }
 </style>
