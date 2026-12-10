@@ -1,0 +1,86 @@
+/* Site footer – ΑΜΚΕ ΔΙΕΘΝΗΣ ΔΡΑΣΗ */
+footer.site-footer {
+  background: #1f2d3a;
+  color: #d9dee3;
+  text-align: left;
+  padding: 0;
+  margin-top: 80px;
+  font-size: 15px;
+  line-height: 1.6;
+  border-top: 3px solid #F4D35E;
+}
+footer.site-footer .sf-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 56px 24px 40px;
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1.3fr;
+  gap: 40px;
+}
+footer.site-footer a {
+  color: #d9dee3;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+footer.site-footer a:hover { color: #F4D35E; }
+footer.site-footer .sf-name {
+  display: block;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: .04em;
+  color: #fff;
+  margin-bottom: 14px;
+}
+footer.site-footer .sf-name span {
+  display: block;
+  font-weight: 300;
+  font-size: 13px;
+  letter-spacing: .32em;
+  color: #F4D35E;
+  margin-top: 2px;
+}
+footer.site-footer .sf-brand p {
+  margin: 0;
+  max-width: 300px;
+  color: #aab4bd;
+  font-weight: 300;
+}
+footer.site-footer h3 {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: #8796a3;
+  margin: 4px 0 16px;
+}
+footer.site-footer .sf-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-style: normal;
+}
+footer.site-footer .sf-col em {
+  font-style: normal;
+  font-size: 13px;
+  color: #8796a3;
+  margin-left: 4px;
+}
+footer.site-footer .sf-col > span, footer.site-footer .sf-col a > span:first-child { color: inherit; }
+footer.site-footer .sf-col em, footer.site-footer .sf-col em span { white-space: nowrap; color: #8796a3; }
+footer.site-footer .sf-legal {
+  margin: 0;
+  padding: 18px 24px;
+  border-top: 1px solid rgba(255,255,255,.08);
+  text-align: center;
+  font-size: 13px;
+  color: #8796a3;
+}
+footer.site-footer ul li::before { content: none; }
+@media (max-width: 860px) {
+  footer.site-footer .sf-inner { grid-template-columns: 1fr 1fr; gap: 32px; }
+  footer.site-footer .sf-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 480px) {
+  footer.site-footer .sf-inner { grid-template-columns: 1fr; padding: 44px 22px 32px; }
+  footer.site-footer .sf-legal { padding: 18px 72px 22px 22px; text-align: left; }
+}

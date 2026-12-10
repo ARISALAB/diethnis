@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /1.html
+Disallow: /culturepage.html
+Disallow: /responsive-actions.html
+Disallow: /volunteer.html
+
+Sitemap: https://amkediethnisdrasi.gr/sitemap.xml

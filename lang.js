@@ -1,5 +1,9 @@
 const translations = {
   el: {
+    "ft-about": "Αστική Μη Κερδοσκοπική Εταιρεία για τον σύγχρονο ελληνικό πολιτισμό στον κόσμο. Από το 2024.",
+    "ft-h-nav": "Η εταιρεία", "ft-about-link": "Σχετικά με εμάς", "ft-projects": "Δράσεις", "ft-contact": "Επικοινωνία",
+    "ft-h-join": "Στήριξε", "ft-friend": "Γίνε Φίλος", "ft-member": "Γίνε Μέλος", "ft-sponsor": "Γίνε Χορηγός", "ft-year": "έτος",
+    "ft-h-contact": "Επικοινωνία", "ft-address": "Λάμπρου Κατσώνη 51, 11471 Αθήνα",
     "main-title": "Α.Μ.Κ.Ε. ΔΙΕΘΝΗΣ ΔΡΑΣΗ",
     "subtitle": "INTERACTION",
     "slogan": "Σύγχρονη Πολιτιστική Παρουσία με Παγκόσμια Προοπτική",
@@ -27,7 +31,7 @@ const translations = {
     "join-us-volunteer-description": "Αν θέλεις να προσφέρεις χρόνο, δημιουργικότητα και ενέργεια, μπορείς να συμβάλεις στις δράσεις μας και να αποκτήσεις πολύτιμες εμπειρίες μέσα από την προσφορά.",
     "join-us-button": "Μάθε περισσότερα",
     "contact-title": "Επικοινωνήστε μαζί μας",
-    "footer-text": "© Α.Μ.Κ.Ε. ΔΙΕΘΝΗΣ ΔΡΑΣΗ - INTERACTION | All rights reserved",
+    "footer-text": "© 2026 Α.Μ.Κ.Ε. ΔΙΕΘΝΗΣ ΔΡΑΣΗ – INTERACTION · Με επιφύλαξη παντός δικαιώματος",
     "about-description": "Η <strong>Αστική Μη Κερδοσκοπική Εταιρία ΔΙΕΘΝΗΣ ΔΡΑΣΗ – INTERACTION</strong> ιδρύθηκε το 2024, έχοντας ως κεντρικό άξονα τη σύνδεση της Ελλάδας του σήμερα με τον υπόλοιπο κόσμο.",
     "main-goals-title": "Βασικοί σκοποί μας αποτελούν:",
     "goal-1": "Η ενίσχυση της προσφοράς της Ελλάδας και των σύγχρονων Ελλήνων καλλιτεχνών και δημιουργών στην παγκόσμια πολιτιστική αρένα",
@@ -260,6 +264,10 @@ const translations = {
     "btn-learn-more-berlin": "Μάθετε περισσότερα" // ΝΕΑ ΜΕΤΑΦΡΑΣΗ
   },
   en: {
+    "ft-about": "A non-profit civil company bringing contemporary Greek culture to the world. Since 2024.",
+    "ft-h-nav": "The organisation", "ft-about-link": "About us", "ft-projects": "Projects", "ft-contact": "Contact",
+    "ft-h-join": "Support us", "ft-friend": "Become a Friend", "ft-member": "Become a Member", "ft-sponsor": "Become a Sponsor", "ft-year": "year",
+    "ft-h-contact": "Contact", "ft-address": "51 Lamprou Katsoni St, 11471 Athens, Greece",
     "main-title": "A.M.K.E. DIETHNIS DRASI",
     "subtitle": "INTERACTION",
     "slogan": "Modern Cultural Presence with a Global Perspective",
@@ -287,7 +295,7 @@ const translations = {
     "join-us-volunteer-description": "If you want to offer time, creativity, and energy, you can contribute to our actions and gain valuable experience through giving",
     "join-us-button": "Learn more",
     "contact-title": "Contact Us",
-    "footer-text": "© A.M.K.E. DIETHNIS DRASI - INTERACTION | All rights reserved",
+    "footer-text": "© 2026 A.M.K.E. DIETHNIS DRASI – INTERACTION · All rights reserved",
     "about-description": "<strong>A.M.K.E. DIETHNIS DRASI – INTERACTION</strong> was founded in 2024, aiming to connect today’s Greece with the world.",
     "main-goals-title": "Our main goals include:",
     "goal-1": "Promoting the contribution of Greece and modern Greek artists and creators in the global cultural arena",
