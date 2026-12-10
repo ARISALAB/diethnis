@@ -1,5 +1,11 @@
 const translations = {
   el: {
+    "st-more": "Δες τη δράση",
+    "st-culture-d": "Εκθέσεις, συναυλίες και παραστάσεις σε Ελλάδα και εξωτερικό, με Έλληνες δημιουργούς.",
+    "st-tourism-d": "Αναδεικνύουμε την πολιτιστική κληρονομιά και τους προορισμούς της Ελλάδας διεθνώς.",
+    "st-environment-d": "Ημερίδες και πρωτοβουλίες για την προστασία του περιβάλλοντος και τη βιώσιμη ανάπτυξη.",
+    "st-education-d": "Συνεργασίες με πανεπιστήμια και προγράμματα διά βίου μάθησης, στην Ελλάδα και διεθνώς.",
+    "st-technology-d": "Ψηφιακά εργαλεία και καινοτόμες λύσεις στην υπηρεσία του πολιτισμού.",
     "btn-about": "Γνώρισε την ΑΜΚΕ",
     "btn-projects": "Όλες οι δράσεις",
     "btn-connect": "Όλοι οι τρόποι συμμετοχής",
@@ -272,6 +278,12 @@ const translations = {
     "btn-learn-more-berlin": "Μάθετε περισσότερα" // ΝΕΑ ΜΕΤΑΦΡΑΣΗ
   },
   en: {
+    "st-more": "See more",
+    "st-culture-d": "Exhibitions, concerts and performances in Greece and abroad, featuring Greek artists.",
+    "st-tourism-d": "We showcase Greece’s cultural heritage and destinations to the world.",
+    "st-environment-d": "Seminars and initiatives for environmental protection and sustainable development.",
+    "st-education-d": "Partnerships with universities and lifelong-learning programmes, in Greece and abroad.",
+    "st-technology-d": "Digital tools and innovative solutions in the service of culture.",
     "btn-about": "About us",
     "btn-projects": "All projects",
     "btn-connect": "All ways to get involved",
