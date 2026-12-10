@@ -1,5 +1,13 @@
 const translations = {
   el: {
+    "btn-about": "Γνώρισε την ΑΜΚΕ",
+    "btn-projects": "Όλες οι δράσεις",
+    "btn-connect": "Όλοι οι τρόποι συμμετοχής",
+    "btn-contact": "Φόρμα επικοινωνίας",
+    "hero-btn-member": "Γίνε Μέλος",
+    "hero-btn-projects": "Οι δράσεις μας",
+    "ct-phone": "Τηλέφωνο",
+    "ct-address-label": "Διεύθυνση",
     "ft-about": "Αστική Μη Κερδοσκοπική Εταιρεία για τον σύγχρονο ελληνικό πολιτισμό στον κόσμο. Από το 2024.",
     "ft-h-nav": "Η εταιρεία", "ft-about-link": "Σχετικά με εμάς", "ft-projects": "Δράσεις", "ft-contact": "Επικοινωνία",
     "ft-h-join": "Στήριξε", "ft-friend": "Γίνε Φίλος", "ft-member": "Γίνε Μέλος", "ft-sponsor": "Γίνε Χορηγός", "ft-year": "έτος",
@@ -264,6 +272,14 @@ const translations = {
     "btn-learn-more-berlin": "Μάθετε περισσότερα" // ΝΕΑ ΜΕΤΑΦΡΑΣΗ
   },
   en: {
+    "btn-about": "About us",
+    "btn-projects": "All projects",
+    "btn-connect": "All ways to get involved",
+    "btn-contact": "Contact form",
+    "hero-btn-member": "Become a Member",
+    "hero-btn-projects": "Our work",
+    "ct-phone": "Phone",
+    "ct-address-label": "Address",
     "ft-about": "A non-profit civil company bringing contemporary Greek culture to the world. Since 2024.",
     "ft-h-nav": "The organisation", "ft-about-link": "About us", "ft-projects": "Projects", "ft-contact": "Contact",
     "ft-h-join": "Support us", "ft-friend": "Become a Friend", "ft-member": "Become a Member", "ft-sponsor": "Become a Sponsor", "ft-year": "year",
