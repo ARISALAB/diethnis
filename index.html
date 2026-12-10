@@ -2838,10 +2838,11 @@ t.innerHTML=words.map(function(w,i){return '<span class="w" style="transition-de
         if (i === cur) return; cur = i;
         [names, descs].forEach(function (list) { list.forEach(function (el) { el.classList.toggle('on', +el.dataset.i === i); }); });
     }
+    var lastUser = 0;
     names.forEach(function (a) {
-        a.addEventListener('mouseenter', function () { show(+a.dataset.i); });
+        a.addEventListener('mouseenter', function () { show(+a.dataset.i); lastUser = Date.now(); });
         a.addEventListener('focus', function () { show(+a.dataset.i); });
-        a.addEventListener('click', function (e) { if (touch && +a.dataset.i !== cur) { e.preventDefault(); show(+a.dataset.i); } });
+        a.addEventListener('click', function (e) { lastUser = Date.now(); if (touch && +a.dataset.i !== cur) { e.preventDefault(); show(+a.dataset.i); } });
     });
     if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { inView = es[0].isIntersecting; }, { threshold: .2 }).observe(st); else inView = true;
     var sc = 0;
@@ -2849,6 +2850,7 @@ t.innerHTML=words.map(function(w,i){return '<span class="w" style="transition-de
         if (!inView || document.hidden) return;
         sc = (sc + 1) % scenes.length;
         scenes.forEach(function (el) { el.classList.toggle('on', +el.dataset.s === sc); });
+        if (Date.now() - lastUser > 8000) show((cur + 1) % names.length);
     }, 6000);
 })();
 </script>
