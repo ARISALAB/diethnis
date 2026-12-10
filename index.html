@@ -1323,21 +1323,16 @@ footer {
 #projects.stage {
     position: relative; overflow: hidden; padding: 0 !important; text-align: left !important;
     background: #2C3E50 !important; color: #fff; min-height: 760px; height: 92vh; max-height: 900px;
-    --x: 60%; --y: 50%; --r: 680px; cursor: default;
+    
 }
-.st-scene { position: absolute; inset: 0; opacity: 0; transition: opacity 1.1s ease; }
+.st-scene { position: absolute; inset: 0; opacity: 0; transition: opacity 1.8s ease-in-out; }
 .st-scene.on { opacity: 1; }
-.st-scene img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.st-scene.on img { animation: stDrift 14s ease-out forwards; }
-@keyframes stDrift { from { transform: scale(1.08); } to { transform: scale(1); } }
-.st-dark { filter: grayscale(1) contrast(1.1) brightness(.9); opacity: .22; }
-.st-lit { mix-blend-mode: screen; filter: brightness(1.1) saturate(1.05);
-    -webkit-mask-image: radial-gradient(circle var(--r) at var(--x) var(--y), #000 0%, rgba(0,0,0,.85) 30%, rgba(0,0,0,.35) 65%, rgba(0,0,0,0) 100%);
-            mask-image: radial-gradient(circle var(--r) at var(--x) var(--y), #000 0%, rgba(0,0,0,.85) 30%, rgba(0,0,0,.35) 65%, rgba(0,0,0,0) 100%);
-}
+.st-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 45%;
+    animation: stDrift 24s ease-in-out infinite alternate; will-change: transform; }
+@keyframes stDrift { from { transform: scale(1); } to { transform: scale(1.07); } }
 .st-veil { position: absolute; inset: 0; pointer-events: none;
-    background: linear-gradient(90deg, rgba(44,62,80,.92) 0%, rgba(44,62,80,.6) 32%, rgba(44,62,80,0) 60%),
-                linear-gradient(0deg, rgba(44,62,80,.8) 0%, rgba(44,62,80,0) 35%); }
+    background: linear-gradient(90deg, rgba(44,62,80,.96) 0%, rgba(44,62,80,.86) 30%, rgba(44,62,80,.4) 52%, rgba(44,62,80,.08) 75%),
+                linear-gradient(0deg, rgba(44,62,80,.9) 0%, rgba(44,62,80,.35) 30%, rgba(44,62,80,0) 50%); }
 .st-inner { position: relative; z-index: 2; height: 100%; max-width: 1240px; margin: 0 auto; padding: 70px 40px 60px;
     display: flex; justify-content: space-between; align-items: stretch; gap: 40px; box-sizing: border-box; pointer-events: none; }
 .st-inner a, .st-inner h3 { pointer-events: auto; }
@@ -1349,30 +1344,29 @@ footer {
 .st-name {
     display: inline-flex; align-items: baseline; gap: 18px; text-decoration: none;
     font-size: clamp(34px, 4.6vw, 68px); font-weight: 700; line-height: 1.12; letter-spacing: -.01em;
-    color: rgba(255,255,255,.22); transition: color .45s ease, transform .45s ease;
+    color: rgba(255,255,255,.35); transition: color .5s ease;
 }
-.st-num { font-size: .26em; font-weight: 600; letter-spacing: .1em; color: rgba(244,211,94,.0); transition: color .45s ease; transform: translateY(-.9em); }
+.st-num { font-size: .26em; font-weight: 600; letter-spacing: .1em; color: rgba(255,255,255,.35); transition: color .5s ease; transform: translateY(-.9em); }
 .st-name:hover, .st-name.on { color: #fff; }
-.st-name.on { transform: translateX(10px); }
 .st-name.on .st-num { color: #F4D35E; }
 .st-right { position: relative; align-self: flex-end; width: 360px; min-height: 170px; display: flex; flex-direction: column; justify-content: flex-end; }
-.st-desc { position: absolute; left: 0; right: 0; bottom: 64px; opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; pointer-events: none; }
-.st-desc.on { opacity: 1; transform: none; pointer-events: auto; }
+.st-desc { position: absolute; left: 0; right: 0; bottom: 64px; opacity: 0; transition: opacity .7s ease; pointer-events: none; }
+.st-desc.on { opacity: 1; pointer-events: auto; }
 .st-desc p { text-shadow: 0 1px 10px rgba(20,30,40,.85); margin: 0 0 14px; font-size: 1.15em; line-height: 1.6; color: #e9ecef; border-left: 3px solid #F4D35E; padding-left: 16px; }
 .st-more { color: #F4D35E; font-weight: 600; text-decoration: none; padding-left: 19px; }
 .st-more::after { content: ' →'; }
 .st-all { align-self: flex-start; margin: 0 !important; }
 @media (max-width: 860px) {
-    #projects.stage { height: auto; max-height: none; min-height: 100svh; --r: 360px; }
+    #projects.stage { height: auto; max-height: none; min-height: 100svh; }
     .st-inner { flex-direction: column; justify-content: space-between; padding: 56px 22px 40px; gap: 26px; min-height: 100svh; }
-    .st-veil { background: linear-gradient(0deg, rgba(44,62,80,.92) 0%, rgba(44,62,80,.4) 55%, rgba(44,62,80,.7) 100%); }
+    .st-veil { background: linear-gradient(180deg, rgba(44,62,80,.93) 0%, rgba(44,62,80,.78) 38%, rgba(44,62,80,.5) 58%, rgba(44,62,80,.94) 85%); }
     .st-name { font-size: 34px; gap: 12px; }
     .st-right { width: 100%; align-self: stretch; min-height: 0; }
     .st-desc { position: relative; bottom: auto; display: none; }
     .st-desc.on { display: block; margin-bottom: 18px; }
 }
 @media (prefers-reduced-motion: reduce) {
-    .st-scene.on img { animation: none; }
+    .st-img { animation: none; }
 }
 </style>
 </head>
@@ -1443,28 +1437,22 @@ footer {
 
     <section id="projects" class="stage" aria-label="Δράσεις">
         <div class="st-scene on" data-s="0" aria-hidden="true">
-            <img class="st-dark" src="opt/sb-3.webp" alt="" loading="lazy" decoding="async">
-            <img class="st-lit" src="opt/sb-3.webp" alt="Παράσταση σύγχρονου χορού" loading="lazy" decoding="async">
+            <img class="st-img" src="opt/sb-3.webp" alt="Παράσταση σύγχρονου χορού" loading="lazy" decoding="async">
         </div>
         <div class="st-scene" data-s="1" aria-hidden="true">
-            <img class="st-dark" src="opt/sb-2.webp" alt="" loading="lazy" decoding="async">
-            <img class="st-lit" src="opt/sb-2.webp" alt="Μουσικοί σε συναυλία" loading="lazy" decoding="async">
+            <img class="st-img" src="opt/sb-2.webp" alt="Μουσικοί σε συναυλία" loading="lazy" decoding="async">
         </div>
         <div class="st-scene" data-s="2" aria-hidden="true">
-            <img class="st-dark" src="opt/sb-4.webp" alt="" loading="lazy" decoding="async">
-            <img class="st-lit" src="opt/sb-4.webp" alt="Συναυλία πιάνου μπροστά στο κοινό" loading="lazy" decoding="async">
+            <img class="st-img" src="opt/sb-4.webp" alt="Συναυλία πιάνου μπροστά στο κοινό" loading="lazy" decoding="async">
         </div>
         <div class="st-scene" data-s="3" aria-hidden="true">
-            <img class="st-dark" src="opt/sb-5.webp" alt="" loading="lazy" decoding="async">
-            <img class="st-lit" src="opt/sb-5.webp" alt="Κοινό σε εκδήλωση του GRis Festival" loading="lazy" decoding="async">
+            <img class="st-img" src="opt/sb-5.webp" alt="Κοινό σε εκδήλωση του GRis Festival" loading="lazy" decoding="async">
         </div>
         <div class="st-scene" data-s="4" aria-hidden="true">
-            <img class="st-dark" src="opt/sb-6.webp" alt="" loading="lazy" decoding="async">
-            <img class="st-lit" src="opt/sb-6.webp" alt="Βράβευση σε εκδήλωση" loading="lazy" decoding="async">
+            <img class="st-img" src="opt/sb-6.webp" alt="Βράβευση σε εκδήλωση" loading="lazy" decoding="async">
         </div>
         <div class="st-scene" data-s="5" aria-hidden="true">
-            <img class="st-dark" src="opt/sb-7.webp" alt="" loading="lazy" decoding="async">
-            <img class="st-lit" src="opt/sb-7.webp" alt="Ομιλητές σε ημερίδα" loading="lazy" decoding="async">
+            <img class="st-img" src="opt/sb-7.webp" alt="Ομιλητές σε ημερίδα" loading="lazy" decoding="async">
         </div>
         <div class="st-veil"></div>
         <div class="st-inner">
@@ -2819,38 +2807,23 @@ t.innerHTML=words.map(function(w,i){return '<span class="w" style="transition-de
 (function () {
     var st = document.getElementById('projects'); if (!st || !st.classList.contains('stage')) return;
     var scenes = st.querySelectorAll('.st-scene'), names = st.querySelectorAll('.st-name'), descs = st.querySelectorAll('.st-desc');
-    var cur = 0, lastMove = 0, inView = false, t0 = performance.now();
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var touch = window.matchMedia('(hover: none)').matches;
+    var cur = 0, inView = false, touch = window.matchMedia('(hover: none)').matches;
     function show(i) {
         if (i === cur) return; cur = i;
         [names, descs].forEach(function (list) { list.forEach(function (el) { el.classList.toggle('on', +el.dataset.i === i); }); });
     }
-    function setSpot(x, y) { st.style.setProperty('--x', x + 'px'); st.style.setProperty('--y', y + 'px'); }
-    st.addEventListener('mousemove', function (e) { var r = st.getBoundingClientRect(); setSpot(e.clientX - r.left, e.clientY - r.top); lastMove = performance.now(); });
-    st.addEventListener('touchmove', function (e) { var r = st.getBoundingClientRect(), t = e.touches[0]; setSpot(t.clientX - r.left, t.clientY - r.top); lastMove = performance.now(); }, { passive: true });
     names.forEach(function (a) {
-        a.addEventListener('mouseenter', function () { show(+a.dataset.i); lastMove = performance.now(); });
+        a.addEventListener('mouseenter', function () { show(+a.dataset.i); });
         a.addEventListener('focus', function () { show(+a.dataset.i); });
-        a.addEventListener('click', function (e) { if (touch && +a.dataset.i !== cur) { e.preventDefault(); show(+a.dataset.i); lastMove = performance.now(); } });
+        a.addEventListener('click', function (e) { if (touch && +a.dataset.i !== cur) { e.preventDefault(); show(+a.dataset.i); } });
     });
-    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { inView = es[0].isIntersecting; }, { threshold: .35 }).observe(st);
-    var lastSwitch = performance.now();
-    function loop(now) {
-        if (!reduce && now - lastMove > 2500) {
-            var w = st.clientWidth, h = st.clientHeight, k = (now - t0) / 1000;
-            setSpot(w * (0.62 + 0.22 * Math.sin(k * 0.45)), h * (0.48 + 0.22 * Math.sin(k * 0.71 + 1)));
-            if (inView && now - lastSwitch > 6500) { show((cur + 1) % names.length); lastSwitch = now; }
-        } else { lastSwitch = now; }
-        requestAnimationFrame(loop);
-    }
-    requestAnimationFrame(loop);
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { inView = es[0].isIntersecting; }, { threshold: .2 }).observe(st); else inView = true;
     var sc = 0;
     setInterval(function () {
         if (!inView || document.hidden) return;
         sc = (sc + 1) % scenes.length;
         scenes.forEach(function (el) { el.classList.toggle('on', +el.dataset.s === sc); });
-    }, 5000);
+    }, 6000);
 })();
 </script>
 </body>
