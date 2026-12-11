@@ -1,5 +1,8 @@
 const translations = {
   el: {
+    "pc-place": "Επίδαυρος",
+    "pc-msg": "Έχετε μια ιδέα, έναν χώρο ή έναν καλλιτέχνη να μας προτείνετε; Γράψτε μας.",
+    "pc-to": "Α.Μ.Κ.Ε. ΔΙΕΘΝΗΣ ΔΡΑΣΗ – INTERACTION",
     "t-kind": "Συμμετοχή",
     "t-sponsor-price": "Κατόπιν επικοινωνίας",
     "gt-title": "Αθήνα · Λονδίνο · Βερολίνο",
@@ -287,6 +290,9 @@ const translations = {
     "btn-learn-more-berlin": "Μάθετε περισσότερα" // ΝΕΑ ΜΕΤΑΦΡΑΣΗ
   },
   en: {
+    "pc-place": "Epidaurus",
+    "pc-msg": "Have an idea, a venue or an artist to suggest? Write to us.",
+    "pc-to": "A.M.K.E. DIETHNIS DRASI – INTERACTION",
     "t-kind": "Membership",
     "t-sponsor-price": "By arrangement",
     "gt-title": "Athens · London · Berlin",
