@@ -1,5 +1,7 @@
 const translations = {
   el: {
+    "t-kind": "Συμμετοχή",
+    "t-sponsor-price": "Κατόπιν επικοινωνίας",
     "gt-title": "Αθήνα · Λονδίνο · Βερολίνο",
     "gb-c1": "Λονδίνο",
     "gb-c2": "Αθήνα",
@@ -285,6 +287,8 @@ const translations = {
     "btn-learn-more-berlin": "Μάθετε περισσότερα" // ΝΕΑ ΜΕΤΑΦΡΑΣΗ
   },
   en: {
+    "t-kind": "Membership",
+    "t-sponsor-price": "By arrangement",
     "gt-title": "Athens · London · Berlin",
     "gb-c1": "London",
     "gb-c2": "Athens",
