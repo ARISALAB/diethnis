@@ -1737,8 +1737,8 @@ footer {
 }
 </style>
 
-<section class="gris-feat" data-aos="fade-up" aria-label="GRis Festival 2026">
-    <div class="gris-trip">
+<section class="gris-feat" aria-label="GRis Festival 2026">
+    <div class="gris-trip" data-aos="fade-up">
         <div class="gt-text">
             <span class="gris-logo-plate"><img class="gris-logo" src="opt/gris.webp" alt="GRis Festival" width="700" height="445" loading="lazy"></span>
             <h3 data-lang-key="gt-title">Αθήνα · Λονδίνο · Βερολίνο</h3>
@@ -1757,7 +1757,7 @@ footer {
             </svg>
         </div>
     </div>
-    <div class="eot-row">
+    <div class="eot-row" data-aos="fade-up">
         <span class="eot-banner-label" data-lang-key="eot-banner-label">Με την υποστήριξη του Ελληνικού Οργανισμού Τουρισμού</span>
         <!-- ΕΟΤ – ανταποδοτική παροχή GRis Festival 2026 (Α.Π. 9564/21.10.2026) -->
         <a href="https://www.visitgreece.gr" target="_blank" rel="noopener" class="eot-link" aria-label="Visit Greece – Greek National Tourism Organisation">
@@ -1767,7 +1767,7 @@ footer {
     <hr class="gold-divider" style="margin: 70px auto 60px;">
 </section>
 <style id="gris-feat">
-.gris-feat { background: #2C3E50; color: #fff; padding: 90px 30px 0; text-align: left; }
+.gris-feat { background: #2C3E50; color: #fff; padding: 90px 30px 0; text-align: left; display: flow-root; }
 .gris-trip { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 40px; align-items: center; }
 .gris-logo-plate { display: inline-block; background: #fff; border-radius: 10px; padding: 14px 22px; margin: 0 0 28px; box-shadow: 0 8px 20px rgba(0,0,0,.25); }
 .gris-logo { width: 170px; height: auto; display: block; }
@@ -2398,17 +2398,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
             <div class="tickets">
                 <a class="ticket-wrap" href="friend.html"><div class="ticket">
-                    <div class="t-stub"><span class="t-kind" data-lang-key="t-kind">Συμμετοχή</span><span class="t-price">25€</span><span class="t-per" data-lang-key="card-friend-fee-label">ετήσια συνδρομή</span><span class="t-no">Νο 0025</span></div>
+                    <div class="t-stub"><span class="t-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span><span class="t-price">25€</span><span class="t-per" data-lang-key="card-friend-fee-label">ετήσια συνδρομή</span><span class="t-no">Νο 0025</span></div>
                     <div class="t-main"><div class="t-title" data-lang-key="card-friend-title">Γίνε Φίλος</div><p class="t-tag" data-lang-key="card-friend-tagline">Στήριξε ένα δυναμικό δίκτυο πολιτισμού και διεθνούς συνεργασίας</p>
                         <ul><li data-lang-key="card-friend-f1">Πρόσβαση σε επιλεγμένες εκδηλώσεις και πολιτιστικές δράσεις</li><li data-lang-key="card-friend-f2">Αποκλειστικές προσκλήσεις και ενημερώσεις</li><li data-lang-key="card-friend-f3">Έκπτωση 10% σε εισιτήρια εκδηλώσεων</li><li data-lang-key="card-friend-f4">Δικτύωση με δημιουργικούς ανθρώπους και επαγγελματίες</li><li data-lang-key="card-friend-f5">Ευκαιρίες εθελοντισμού και κοινωνικής προσφοράς</li></ul><span class="t-btn" data-lang-key="card-friend-btn">Εγγραφή ως Φίλος</span></div>
                 </div></a>
                 <a class="ticket-wrap main" href="member.html"><div class="ticket">
-                    <div class="t-stub"><span class="t-kind" data-lang-key="t-kind">Συμμετοχή</span><span class="t-price">100€</span><span class="t-per" data-lang-key="card-member-fee-label">ετήσια συνδρομή</span><span class="t-no">Νο 0100</span></div>
-                    <div class="t-main"><div class="t-title" data-lang-key="card-member-title">Γίνε Μέλος</div><p class="t-tag" data-lang-key="card-member-tagline">Για φυσικά πρόσωπα που θέλουν ενεργή συμμετοχή</p>
+                    <div class="t-stub"><span class="t-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="t-price">100€</span><span class="t-per" data-lang-key="card-member-fee-label">ετήσια συνδρομή</span><span class="t-no">Νο 0100</span></div>
+                    <div class="t-main"><span class="t-badge" data-lang-key="card-badge-popular">Δημοφιλές</span><div class="t-title" data-lang-key="card-member-title">Γίνε Μέλος</div><p class="t-tag" data-lang-key="card-member-tagline">Για φυσικά πρόσωπα που θέλουν ενεργή συμμετοχή</p>
                         <ul><li data-lang-key="card-member-f1">Ενεργή συμμετοχή στις δράσεις της ΑΜΚΕ</li><li data-lang-key="card-member-f2">Πρόσβαση σε αποκλειστικές εκδηλώσεις</li><li data-lang-key="card-member-f3">Δικαίωμα ψήφου στις γενικές συνελεύσεις</li><li data-lang-key="card-member-f4">Έκπτωση 20% σε εκδηλώσεις & Δικτύωση</li></ul><span class="t-btn" data-lang-key="card-member-btn">Εγγραφή ως Μέλος</span></div>
                 </div></a>
                 <a class="ticket-wrap" href="sponsor.html"><div class="ticket">
-                    <div class="t-stub"><span class="t-kind" data-lang-key="t-kind">Συμμετοχή</span><span class="t-price t-price-txt" data-lang-key="t-sponsor-price">Κατόπιν επικοινωνίας</span><span class="t-per" data-lang-key="card-sponsor-fee-label">για προσαρμοσμένη συνεργασία</span><span class="t-no">Νο ∞</span></div>
+                    <div class="t-stub"><span class="t-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span><span class="t-price t-price-txt" data-lang-key="t-sponsor-price">Κατόπιν επικοινωνίας</span><span class="t-per" data-lang-key="card-sponsor-fee-label">για προσαρμοσμένη συνεργασία</span><span class="t-no">Νο ∞</span></div>
                     <div class="t-main"><div class="t-title" data-lang-key="card-sponsor-title">Γίνε Χορηγός</div><p class="t-tag" data-lang-key="card-sponsor-tagline">Για εταιρείες και οργανισμούς κάθε μεγέθους</p>
                         <ul><li data-lang-key="card-sponsor-f1">Προβολή brand σε εκδηλώσεις & ΜΜΕ</li><li data-lang-key="card-sponsor-f2">Συμμετοχή σε projects υψηλής απήχησης</li><li data-lang-key="card-sponsor-f3">Εταιρική κοινωνική ευθύνη σε δράση</li><li data-lang-key="card-sponsor-f4">Αποκλειστικές συνεργασίες & co-branding</li></ul><span class="t-btn" data-lang-key="card-sponsor-btn">Γίνε Χορηγός</span></div>
                 </div></a>
@@ -2439,7 +2439,13 @@ document.addEventListener('DOMContentLoaded', () => {
             .t-tag { margin: 0 0 14px; color: #5a6b80; font-size: .95em; }
             .t-main ul { list-style: none; margin: 0 0 18px; padding: 0; columns: 2; column-gap: 28px; }
             .t-main li { break-inside: avoid; padding: 4px 0 4px 20px; position: relative; font-size: .92em; color: #2b3e55; line-height: 1.45; }
-            .t-main li::before { content: '' !important; position: absolute; left: 0; top: 11px; width: 8px; height: 8px; border-radius: 50%; background: #F4D35E; box-shadow: 0 0 0 3px rgba(244,211,94,.25); }
+            .t-main li { padding-left: 28px; }
+            .t-main li::before { content: '' !important; position: absolute; left: 0; top: 6px; width: 18px; height: 18px; border-radius: 50%; background: rgba(244,211,94,.28) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b8860b' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center / 11px no-repeat; }
+            .t-ico { display: inline-flex; width: 36px; height: 36px; margin-bottom: 10px; }
+            .t-ico svg { width: 100%; height: 100%; fill: none; stroke: #F4D35E; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+            .t-stub::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, #c9a227, #F4D35E, #c9a227); border-radius: 14px 0 0 0; }
+            .t-main { position: relative; }
+            .t-badge { position: absolute; top: 22px; right: 26px; font-size: .68em; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #0b1d33; background: linear-gradient(135deg, #F4D35E, #e2b93b); padding: 5px 12px; border-radius: 4px; }
             .t-btn { display: inline-block; font-weight: 700; font-size: .92em; letter-spacing: .03em; color: #fff; background: #16365e; padding: 11px 22px; border-radius: 8px; transition: background .25s ease; }
             .main .t-btn { background: #F4D35E; color: #0b1d33; }
             .ticket-wrap:hover .t-btn { background: #0b1d33; }
@@ -2455,6 +2461,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 .t-no { top: 10px; right: 16px; left: auto; bottom: auto; text-align: right; }
                 .t-main { padding: 20px 22px 22px; }
                 .t-main ul { columns: 1; }
+                .t-ico { position: absolute; top: 12px; left: 16px; width: 22px; height: 22px; margin: 0; }
+                .t-stub::before { border-radius: 14px 14px 0 0; }
+                .t-badge { top: 18px; right: 18px; }
+                .main .t-title { padding-right: 110px; }
             }
             @media (prefers-reduced-motion: reduce) { .ticket-wrap { opacity: 1; transform: none !important; transition: none; } }
             </style>
@@ -2465,6 +2475,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             <a href="connect.html" class="join-button" data-lang-key="btn-connect" data-aos="zoom-in" data-aos-delay="200">Όλοι οι τρόποι συμμετοχής</a>
         </div>
+        <hr class="gold-divider seam-line">
     </section>
 
     <script>
@@ -3007,6 +3018,19 @@ t.innerHTML=words.map(function(w,i){return '<span class="w" style="transition-de
         if (Date.now() - lastUser > 8000) show((cur + 1) % names.length);
     }, 6000);
 })();
+</script>
+<style id="gold-seams">
+.gold-divider { transform: scaleX(0); transform-origin: 50% 50%; transition: transform 1.4s cubic-bezier(.2,.8,.2,1);
+    background: linear-gradient(90deg, transparent, rgba(255,250,225,.95), transparent) -30% 0 / 22% 100% no-repeat, linear-gradient(to right, transparent, #F4D35E, transparent) !important; }
+.gold-divider.gd-in { transform: scaleX(1); animation: gdGlint 5.5s ease-in-out 1.4s infinite; }
+@keyframes gdGlint { 0% { background-position: -30% 0, 0 0; } 45%, 100% { background-position: 130% 0, 0 0; } }
+.seam-line { width: 60% !important; max-width: 800px; margin: 80px auto 0 !important; position: relative; z-index: 1; }
+#join-us { padding-bottom: 40px !important; }
+@media (prefers-reduced-motion: reduce) { .gold-divider { transform: none; animation: none !important; } }
+</style>
+<script>
+(function(){var d=document.querySelectorAll('.gold-divider'); if(!('IntersectionObserver' in window)){d.forEach(function(x){x.classList.add('gd-in')});return;}
+ var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('gd-in');o.unobserve(e.target);}})},{threshold:.6}); d.forEach(function(x){o.observe(x)});})();
 </script>
 </body>
 
