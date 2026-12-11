@@ -1741,15 +1741,15 @@ footer {
     <div class="gris-trip">
         <div class="gt-text">
             <span class="gris-logo-plate"><img class="gris-logo" src="opt/gris.webp" alt="GRis Festival" width="700" height="445" loading="lazy"></span>
-            <h3 data-lang-key="gt-title">Αθήνα · Βερολίνο · Λονδίνο</h3>
+            <h3 data-lang-key="gt-title">Αθήνα · Λονδίνο · Βερολίνο</h3>
             <p data-lang-key="gris-p">Το 2026, φεστιβάλ σύγχρονου ελληνικού πολιτισμού με μουσική, θέατρο και συναντήσεις δημιουργών, σε τρεις ευρωπαϊκές πόλεις.</p>
             <a href="https://grisfestival.com/" target="_blank" rel="noopener" class="join-button" data-lang-key="gris-btn">Μάθε για το φεστιβάλ</a>
         </div>
         <div class="gt-map">
             <img src="opt/europe-map.svg" alt="" width="760" height="560" loading="lazy">
-            <svg class="gt-route" viewBox="0 0 760 560" aria-label="Η διαδρομή του GRis Festival: Αθήνα, Βερολίνο, Λονδίνο">
-                <path class="gt-ghost" d="M600.8 502.4 Q611.2 296.0 440.6 179.3 Q326.7 118.6 230.6 204.8"/>
-                <path class="gt-trail" d="M600.8 502.4 Q611.2 296.0 440.6 179.3 Q326.7 118.6 230.6 204.8"/>
+            <svg class="gt-route" viewBox="0 0 760 560" aria-label="Η διαδρομή του GRis Festival: Αθήνα, Λονδίνο, Βερολίνο και επιστροφή στην Αθήνα">
+                <path class="gt-ghost" d="M600.8 502.4 Q350.2 435.0 230.6 204.8 Q344.5 265.6 440.6 179.3 Q591.8 305.6 600.8 502.4"/>
+                <path class="gt-trail" d="M600.8 502.4 Q350.2 435.0 230.6 204.8 Q344.5 265.6 440.6 179.3 Q591.8 305.6 600.8 502.4"/>
                 <g class="gt-city" data-c="0"><circle class="gt-pulse" cx="600.8" cy="502.4" r="9"/><circle class="gt-dot" cx="600.8" cy="502.4" r="7"/><text x="614.8" y="508.4" data-lang-key="gb-c2">Αθήνα</text></g>
                 <g class="gt-city" data-c="1"><circle class="gt-pulse" cx="440.6" cy="179.3" r="9"/><circle class="gt-dot" cx="440.6" cy="179.3" r="7"/><text x="454.6" y="167.3" data-lang-key="gb-c3">Βερολίνο</text></g>
                 <g class="gt-city" data-c="2"><circle class="gt-pulse" cx="230.6" cy="204.8" r="9"/><circle class="gt-dot" cx="230.6" cy="204.8" r="7"/><text x="216.6" y="190.8" text-anchor="end" data-lang-key="gb-c1">Λονδίνο</text></g>
@@ -1808,10 +1808,10 @@ footer {
 (function () {
     var svg = document.querySelector('.gt-route'); if (!svg) return;
     var trail = svg.querySelector('.gt-trail'), plane = svg.querySelector('.gt-plane'), cities = svg.querySelectorAll('.gt-city');
-    var L = trail.getTotalLength(), stops = [0, 0, L];
-    // find length at Berlin (closest point to 2nd city)
-    var bx = +cities[1].querySelector('.gt-dot').getAttribute('cx'), by = +cities[1].querySelector('.gt-dot').getAttribute('cy'), best = 1e9;
-    for (var t = 0; t <= L; t += 2) { var q = trail.getPointAtLength(t), d = (q.x - bx) * (q.x - bx) + (q.y - by) * (q.y - by); if (d < best) { best = d; stops[1] = t; } }
+    var L = trail.getTotalLength();
+    function near(i, from) { var c = cities[i].querySelector('.gt-dot'), x = +c.getAttribute('cx'), y = +c.getAttribute('cy'), best = 1e9, at = from;
+        for (var t = from; t <= L; t += 2) { var q = trail.getPointAtLength(t), d = (q.x - x) * (q.x - x) + (q.y - y) * (q.y - y); if (d < best) { best = d; at = t; } if (best < 4 && d > 400) break; } return at; }
+    var sLondon = near(2, 0), sBerlin = near(1, sLondon + 20);
     trail.style.strokeDasharray = L; trail.style.strokeDashoffset = L;
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     function ease(x) { return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; }
@@ -1833,10 +1833,12 @@ footer {
         cities.forEach(function (c) { c.classList.remove('on'); }); place(0); plane.classList.add('on');
         if (reduce) { place(L); cities.forEach(function (c) { c.classList.add('on'); }); plane.classList.remove('on'); return; }
         setTimeout(function () { lit(0);
-            setTimeout(function () { leg(0, stops[1], 2600, function () { lit(1);
-                setTimeout(function () { leg(stops[1], L, 2400, function () { lit(2);
-                    setTimeout(function () { plane.classList.remove('on'); running = false; }, 900);
-                    setTimeout(trip, 9000);
+            setTimeout(function () { leg(0, sLondon, 2600, function () { lit(2);
+                setTimeout(function () { leg(sLondon, sBerlin, 1700, function () { lit(1);
+                    setTimeout(function () { leg(sBerlin, L, 2400, function () { lit(0);
+                        setTimeout(function () { plane.classList.remove('on'); running = false; }, 900);
+                        setTimeout(trip, 9000);
+                    }); }, 700);
                 }); }, 700);
             }); }, 600);
         }, 300);

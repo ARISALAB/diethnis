@@ -1,6 +1,6 @@
 const translations = {
   el: {
-    "gt-title": "Αθήνα · Βερολίνο · Λονδίνο",
+    "gt-title": "Αθήνα · Λονδίνο · Βερολίνο",
     "gb-c1": "Λονδίνο",
     "gb-c2": "Αθήνα",
     "gb-c3": "Βερολίνο",
@@ -285,7 +285,7 @@ const translations = {
     "btn-learn-more-berlin": "Μάθετε περισσότερα" // ΝΕΑ ΜΕΤΑΦΡΑΣΗ
   },
   en: {
-    "gt-title": "Athens · Berlin · London",
+    "gt-title": "Athens · London · Berlin",
     "gb-c1": "London",
     "gb-c2": "Athens",
     "gb-c3": "Berlin",
