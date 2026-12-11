@@ -1737,36 +1737,116 @@ footer {
 }
 </style>
 
-<div class="banners-wrapper" data-aos="fade-up">
-    <div class="banners-inner">
-    <a href="https://grisfestival.com/" target="_blank" rel="noopener" class="banner-card">
-        <img src="opt/gris.webp" width="700" height="446" loading="lazy" decoding="async" alt="GRis Festival 2026">
-        <div class="banner-card-overlay"></div>
-        <div class="banner-card-info">
-            <div class="banner-card-title" data-lang-key="banner-title-gris">GRis Festival 2026: Λονδίνο, Αθήνα, Βερολίνο</div>
-            <div class="banner-card-sub">
-                <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                grisfestival.com
-            </div>
+<section class="gris-feat" data-aos="fade-up" aria-label="GRis Festival 2026">
+    <div class="gris-trip">
+        <div class="gt-text">
+            <span class="gris-logo-plate"><img class="gris-logo" src="opt/gris.webp" alt="GRis Festival" width="700" height="445" loading="lazy"></span>
+            <h3 data-lang-key="gt-title">Αθήνα · Βερολίνο · Λονδίνο</h3>
+            <p data-lang-key="gris-p">Το 2026, φεστιβάλ σύγχρονου ελληνικού πολιτισμού με μουσική, θέατρο και συναντήσεις δημιουργών, σε τρεις ευρωπαϊκές πόλεις.</p>
+            <a href="https://grisfestival.com/" target="_blank" rel="noopener" class="join-button" data-lang-key="gris-btn">Μάθε για το φεστιβάλ</a>
         </div>
-    </a>
-
-    <div class="eot-banner-label" data-lang-key="eot-banner-label">Με την υποστήριξη του Ελληνικού Οργανισμού Τουρισμού</div>
-
-    <!-- ΕΟΤ – ανταποδοτική παροχή GRis Festival 2026 (Α.Π. 9564/21.10.2026) -->
-    <a href="https://www.visitgreece.gr" target="_blank" rel="noopener" class="banner-card eot-card" aria-label="Visit Greece – Greek National Tourism Organisation">
-        <img src="opt/eot.webp" width="600" height="300" decoding="async" alt="Greece. Feel the beat? – Greek National Tourism Organisation – visitgreece.gr" loading="lazy">
-    </a>
+        <div class="gt-map">
+            <img src="opt/europe-map.svg" alt="" width="760" height="560" loading="lazy">
+            <svg class="gt-route" viewBox="0 0 760 560" aria-label="Η διαδρομή του GRis Festival: Αθήνα, Βερολίνο, Λονδίνο">
+                <path class="gt-ghost" d="M600.8 502.4 Q611.2 296.0 440.6 179.3 Q326.7 118.6 230.6 204.8"/>
+                <path class="gt-trail" d="M600.8 502.4 Q611.2 296.0 440.6 179.3 Q326.7 118.6 230.6 204.8"/>
+                <g class="gt-city" data-c="0"><circle class="gt-pulse" cx="600.8" cy="502.4" r="9"/><circle class="gt-dot" cx="600.8" cy="502.4" r="7"/><text x="614.8" y="508.4" data-lang-key="gb-c2">Αθήνα</text></g>
+                <g class="gt-city" data-c="1"><circle class="gt-pulse" cx="440.6" cy="179.3" r="9"/><circle class="gt-dot" cx="440.6" cy="179.3" r="7"/><text x="454.6" y="167.3" data-lang-key="gb-c3">Βερολίνο</text></g>
+                <g class="gt-city" data-c="2"><circle class="gt-pulse" cx="230.6" cy="204.8" r="9"/><circle class="gt-dot" cx="230.6" cy="204.8" r="7"/><text x="216.6" y="190.8" text-anchor="end" data-lang-key="gb-c1">Λονδίνο</text></g>
+                <g class="gt-plane"><path d="M22 0 L-12 -12 L-6 0 L-12 12 Z"/></g>
+            </svg>
+        </div>
     </div>
-    <style>
-    .banners-wrapper .banners-inner { flex-direction: column; align-items: center; flex-wrap: nowrap; gap: 0; }
-    .banners-inner .banner-card { width: 100%; max-width: 560px; flex: none; }
-    .banners-inner .banner-card img { height: auto; aspect-ratio: 2 / 1; }
-    .eot-card:hover img { transform: none; }
-    .eot-banner-label { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: #F4D35E; opacity: .85; margin: 22px 0; padding: 0 8px; text-align: center; }
-    </style>
-    <hr class="gold-divider" style="margin: 60px auto 60px;">
-</div>
+    <div class="eot-row">
+        <span class="eot-banner-label" data-lang-key="eot-banner-label">Με την υποστήριξη του Ελληνικού Οργανισμού Τουρισμού</span>
+        <!-- ΕΟΤ – ανταποδοτική παροχή GRis Festival 2026 (Α.Π. 9564/21.10.2026) -->
+        <a href="https://www.visitgreece.gr" target="_blank" rel="noopener" class="eot-link" aria-label="Visit Greece – Greek National Tourism Organisation">
+            <img src="opt/eot.webp" width="600" height="300" decoding="async" loading="lazy" alt="Greece. Feel the beat? – Greek National Tourism Organisation – visitgreece.gr">
+        </a>
+    </div>
+    <hr class="gold-divider" style="margin: 70px auto 60px;">
+</section>
+<style id="gris-feat">
+.gris-feat { background: #2C3E50; color: #fff; padding: 90px 30px 0; text-align: left; }
+.gris-trip { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 40px; align-items: center; }
+.gris-logo-plate { display: inline-block; background: #fff; border-radius: 10px; padding: 14px 22px; margin: 0 0 28px; box-shadow: 0 8px 20px rgba(0,0,0,.25); }
+.gris-logo { width: 170px; height: auto; display: block; }
+.gris-feat h3 { color: #fff; font-size: 1.55em; margin: 0 0 20px; display: inline-block; border-bottom: 3px solid #F4D35E; padding-bottom: 6px; }
+.gt-text p { color: #d6dde4; line-height: 1.7; margin: 0 0 26px; font-size: 1.05em; }
+.gt-text .join-button { margin: 0; }
+.gt-map { position: relative; }
+.gt-map img { width: 100%; height: auto; display: block; opacity: .95;
+    -webkit-mask-image: radial-gradient(ellipse 62% 60% at 55% 52%, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse 62% 60% at 55% 52%, #000 55%, transparent 100%); }
+.gt-route { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.gt-ghost { fill: none; stroke: rgba(244,211,94,.25); stroke-width: 2; stroke-dasharray: 2 7; stroke-linecap: round; }
+.gt-trail { fill: none; stroke: #F4D35E; stroke-width: 3; stroke-linecap: round; }
+.gt-dot { fill: #2C3E50; stroke: rgba(244,211,94,.6); stroke-width: 3; transition: fill .4s ease, stroke .4s ease; }
+.gt-pulse { fill: none; stroke: #F4D35E; stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center; }
+.gt-city text { fill: rgba(255,255,255,.45); font-size: 22px; font-weight: 700; font-family: inherit; transition: fill .5s ease; }
+.gt-city.on .gt-dot { fill: #F4D35E; stroke: #F4D35E; }
+.gt-city.on text { fill: #fff; }
+.gt-city.on .gt-pulse { animation: gtPulse 1.6s ease-out 1; }
+@keyframes gtPulse { from { opacity: .9; transform: scale(1); } to { opacity: 0; transform: scale(3.2); } }
+.gt-plane path { fill: #F4D35E; stroke: #2C3E50; stroke-width: 1.5; }
+.gt-plane { opacity: 0; transition: opacity .4s ease; }
+.gt-plane.on { opacity: 1; }
+.eot-row { max-width: 1140px; margin: 0 auto; display: flex; align-items: center; justify-content: center; gap: 40px; padding: 60px 30px 0; }
+.eot-row .eot-banner-label { font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: #F4D35E; opacity: .9; max-width: 260px; line-height: 1.6; text-align: right; margin: 0; }
+.eot-link img { width: 420px; max-width: 100%; height: auto; display: block; border-radius: 10px; box-shadow: 0 10px 24px rgba(0,0,0,.3); }
+@media (max-width: 860px) {
+    .gris-feat { padding: 56px 16px 0; text-align: center; }
+    .gris-trip { grid-template-columns: 1fr; gap: 24px; }
+    .gt-map { order: -1; }
+    .gris-logo-plate { margin-bottom: 20px; } .gris-logo { width: 140px; }
+    .gt-city text { font-size: 30px; }
+    .eot-row { flex-direction: column; gap: 18px; padding-top: 44px; }
+    .eot-row .eot-banner-label { text-align: center; max-width: none; }
+    .eot-link img { width: 100%; max-width: 420px; }
+}
+</style>
+<script>
+(function () {
+    var svg = document.querySelector('.gt-route'); if (!svg) return;
+    var trail = svg.querySelector('.gt-trail'), plane = svg.querySelector('.gt-plane'), cities = svg.querySelectorAll('.gt-city');
+    var L = trail.getTotalLength(), stops = [0, 0, L];
+    // find length at Berlin (closest point to 2nd city)
+    var bx = +cities[1].querySelector('.gt-dot').getAttribute('cx'), by = +cities[1].querySelector('.gt-dot').getAttribute('cy'), best = 1e9;
+    for (var t = 0; t <= L; t += 2) { var q = trail.getPointAtLength(t), d = (q.x - bx) * (q.x - bx) + (q.y - by) * (q.y - by); if (d < best) { best = d; stops[1] = t; } }
+    trail.style.strokeDasharray = L; trail.style.strokeDashoffset = L;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function ease(x) { return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; }
+    function place(len) {
+        var a = trail.getPointAtLength(Math.max(0, len - 1)), b = trail.getPointAtLength(Math.min(L, len + 1));
+        var ang = Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI;
+        plane.setAttribute('transform', 'translate(' + b.x + ' ' + b.y + ') rotate(' + ang + ')');
+        trail.style.strokeDashoffset = L - len;
+    }
+    function lit(i) { cities[i].classList.remove('on'); void cities[i].getBBox(); cities[i].classList.add('on'); }
+    var running = false;
+    function leg(from, to, dur, done) {
+        var t0 = null;
+        function step(ts) { if (!t0) t0 = ts; var k = Math.min(1, (ts - t0) / dur); place(from + (to - from) * ease(k)); if (k < 1) requestAnimationFrame(step); else done(); }
+        requestAnimationFrame(step);
+    }
+    function trip() {
+        if (running) return; running = true;
+        cities.forEach(function (c) { c.classList.remove('on'); }); place(0); plane.classList.add('on');
+        if (reduce) { place(L); cities.forEach(function (c) { c.classList.add('on'); }); plane.classList.remove('on'); return; }
+        setTimeout(function () { lit(0);
+            setTimeout(function () { leg(0, stops[1], 2600, function () { lit(1);
+                setTimeout(function () { leg(stops[1], L, 2400, function () { lit(2);
+                    setTimeout(function () { plane.classList.remove('on'); running = false; }, 900);
+                    setTimeout(trip, 9000);
+                }); }, 700);
+            }); }, 600);
+        }, 300);
+    }
+    if ('IntersectionObserver' in window) {
+        var started = false;
+        new IntersectionObserver(function (es) { if (es[0].isIntersecting && !started) { started = true; trip(); } }, { threshold: .4 }).observe(svg);
+    } else trip();
+})();
+</script>
 
 <style>
 /* Χρυσή Διαχωριστική Γραμμή */

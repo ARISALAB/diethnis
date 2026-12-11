@@ -1,5 +1,12 @@
 const translations = {
   el: {
+    "gt-title": "Αθήνα · Βερολίνο · Λονδίνο",
+    "gb-c1": "Λονδίνο",
+    "gb-c2": "Αθήνα",
+    "gb-c3": "Βερολίνο",
+    "gris-cities": "Λονδίνο · Αθήνα · Βερολίνο",
+    "gris-p": "Το 2026, φεστιβάλ σύγχρονου ελληνικού πολιτισμού με μουσική, θέατρο και συναντήσεις δημιουργών, σε τρεις ευρωπαϊκές πόλεις.",
+    "gris-btn": "Μάθε για το φεστιβάλ",
     "st-more": "Δες τη δράση",
     "st-culture-d": "Εκθέσεις, συναυλίες και παραστάσεις σε Ελλάδα και εξωτερικό, με Έλληνες δημιουργούς.",
     "st-tourism-d": "Αναδεικνύουμε την πολιτιστική κληρονομιά και τους προορισμούς της Ελλάδας διεθνώς.",
@@ -278,6 +285,13 @@ const translations = {
     "btn-learn-more-berlin": "Μάθετε περισσότερα" // ΝΕΑ ΜΕΤΑΦΡΑΣΗ
   },
   en: {
+    "gt-title": "Athens · Berlin · London",
+    "gb-c1": "London",
+    "gb-c2": "Athens",
+    "gb-c3": "Berlin",
+    "gris-cities": "London · Athens · Berlin",
+    "gris-p": "In 2026, a festival of contemporary Greek culture with music, theatre and artist talks, in three European cities.",
+    "gris-btn": "Discover the festival",
     "st-more": "See more",
     "st-culture-d": "Exhibitions, concerts and performances in Greece and abroad, featuring Greek artists.",
     "st-tourism-d": "We showcase Greece’s cultural heritage and destinations to the world.",
